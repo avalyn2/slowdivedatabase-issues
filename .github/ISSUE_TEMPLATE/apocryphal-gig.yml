@@ -1,0 +1,26 @@
+name: Apocryphal gig
+description: A date/venue that circulates as Slowdive but never happened
+labels: ["apocryphal"]
+body:
+  - type: input
+    id: date
+    attributes:
+      label: Date (YYYY-MM-DD)
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: City / venue
+  - type: textarea
+    id: claim
+    attributes:
+      label: What circulates, and where (setlist.fm, flyer, tape list…)
+    validations:
+      required: true
+  - type: textarea
+    id: reality
+    attributes:
+      label: Why it never happened / evidence
+    validations:
+      required: true

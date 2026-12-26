@@ -1,0 +1,32 @@
+name: Missing gig
+description: Report a concert that is not in the database
+labels: ["missing-gig"]
+body:
+  - type: input
+    id: date
+    attributes:
+      label: Date (YYYY-MM-DD)
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: City
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue
+  - type: input
+    id: country
+    attributes:
+      label: Country
+  - type: textarea
+    id: details
+    attributes:
+      label: Setlist, lineup, source, notes
+  - type: upload
+    id: files
+    attributes:
+      label: Attachments

@@ -1,0 +1,16 @@
+name: Broken link / missing scan
+description: Dead link or an image that doesn't load
+labels: ["bug"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's broken
+    validations:
+      required: true

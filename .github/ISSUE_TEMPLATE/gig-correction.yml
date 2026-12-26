@@ -1,0 +1,26 @@
+name: Gig correction
+description: Correct a date, venue, lineup or setlist on an existing gig page
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Gig page URL
+      placeholder: https://slowdivedatabase.com/1993/1993-06-12-london/
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it be?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source (link, scan, book, etc.)
+  - type: upload
+    id: files
+    attributes:
+      label: Attachments
+      description: Scans, photos, screenshots (optional)
