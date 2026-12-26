@@ -2,6 +2,7 @@
 
 This repository is only an issue tracker for https://slowdivedatabase.com. There is no code here.
 
+- **New advert, ticket, flyer or press scan?** Use the **New scan** form and attach it.
 - **Missing gig?** Open an issue with date, city, venue and any source.
 - **Wrong setlist / lineup?** Give the correct details and where you saw them.
 - **New advert or ticket scan?** Attach it to an issue.

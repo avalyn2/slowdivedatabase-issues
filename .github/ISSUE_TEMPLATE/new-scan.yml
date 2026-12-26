@@ -1,0 +1,52 @@
+name: New scan (advert, ticket, flyer, press)
+description: Share an advert, ticket stub, flyer, poster or press clipping
+labels: ["scan"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Advert / poster
+        - Ticket stub
+        - Flyer
+        - Press / review clipping
+        - Programme / merch
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: gig
+    attributes:
+      label: Which gig?
+      description: Paste the gig page URL if it exists, or give date, city and venue
+      placeholder: https://slowdivedatabase.com/1994/1994-05-21-toronto/ — or 1994-05-21 Toronto, Lee's Palace
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Date printed on the scan, venue, anything that helps us caption it
+
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: Name or handle as you'd like to be credited (optional)
+
+  - type: upload
+    id: files
+    attributes:
+      label: Attach the scan(s)
+      description: Drag and drop one or more images or PDFs here
+
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Sharing
+      options:
+        - label: I have permission to share this scan, or it's my own photo/scan.
+          required: true
