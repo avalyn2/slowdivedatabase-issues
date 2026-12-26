@@ -12,7 +12,7 @@ share, you're in the right place.
 
 - **You need a free GitHub account** to open an issue. If you don't have one
   (or don't want one), that's fine — email us instead:
-  **https://slowdivedatabase.com/Contact**
+  **https://slowdivedatabase.com/contact**
 - You don't need to know anything about programming, git or Markdown.
   Just fill in the form and press **Submit new issue**.
 - One issue = one thing. If you have three corrections, please open three
@@ -83,5 +83,5 @@ time. But every issue is read, and every scan is kept.
 
 ## Prefer email?
 
-You can always reach us through **https://slowdivedatabase.com/Contact** —
+You can always reach us through **https://slowdivedatabase.com/contact** —
 especially if you don't have a GitHub account.
